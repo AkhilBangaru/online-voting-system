@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Online Voting System</h1>
+
+    <div id="vote-section">
+      <h2>Vote for your candidate</h2>
+      <button onclick="vote('Pawan')">Pawan</button>
+      <button onclick="vote('Bob')">Bob</button>
+      <button onclick="vote('Nani')">Nani</button>
+    </div>
+
+    <div id="result-section">
+      <h2>Voting Results</h2>
+      <button onclick="showResults()">Show Results</button>
+      <div id="results"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
